@@ -2,9 +2,9 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "85549",
-  "Quantity" : "369",
-  "Pcs" : "382"
+  "Amount without Tax & Discount" : "87809",
+  "Quantity" : "378",
+  "Pcs" : "391"
 }, {
   "Store Name" : "Defence Colony",
   "Service Name" : "Hanger",
@@ -58,7 +58,7 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Wash and Iron",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "10032",
-  "Quantity" : "7",
-  "Pcs" : "7"
+  "Amount without Tax & Discount" : "12132",
+  "Quantity" : "9",
+  "Pcs" : "9"
 } ]
