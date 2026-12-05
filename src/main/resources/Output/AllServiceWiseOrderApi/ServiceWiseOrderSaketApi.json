@@ -2,16 +2,16 @@
   "Store Name" : "Saket",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "28643",
-  "Quantity" : "154",
-  "Pcs" : "154"
+  "Amount without Tax & Discount" : "31493",
+  "Quantity" : "163",
+  "Pcs" : "163"
 }, {
   "Store Name" : "Saket",
   "Service Name" : "Hanger",
   "Service Type" : "Top Up/Extra Service",
-  "Amount without Tax & Discount" : "70",
-  "Quantity" : "10",
-  "Pcs" : "10"
+  "Amount without Tax & Discount" : "110",
+  "Quantity" : "14",
+  "Pcs" : "14"
 }, {
   "Store Name" : "Saket",
   "Service Name" : "Premium Laundry",
@@ -30,9 +30,9 @@
   "Store Name" : "Saket",
   "Service Name" : "Premium Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "7410",
-  "Quantity" : "23",
-  "Pcs" : "23"
+  "Amount without Tax & Discount" : "9930",
+  "Quantity" : "29",
+  "Pcs" : "29"
 }, {
   "Store Name" : "Saket",
   "Service Name" : "Steam Iron",
