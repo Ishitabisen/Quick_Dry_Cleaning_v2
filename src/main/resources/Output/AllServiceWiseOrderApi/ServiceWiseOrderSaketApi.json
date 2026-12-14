@@ -2,9 +2,9 @@
   "Store Name" : "Saket",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "63495",
-  "Quantity" : "271",
-  "Pcs" : "271"
+  "Amount without Tax & Discount" : "74844",
+  "Quantity" : "321",
+  "Pcs" : "321"
 }, {
   "Store Name" : "Saket",
   "Service Name" : "Hanger",
@@ -23,16 +23,16 @@
   "Store Name" : "Saket",
   "Service Name" : "Leather Care",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "8732",
-  "Quantity" : "10",
-  "Pcs" : "16"
+  "Amount without Tax & Discount" : "9841",
+  "Quantity" : "11",
+  "Pcs" : "17"
 }, {
   "Store Name" : "Saket",
   "Service Name" : "Premium Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "15880",
-  "Quantity" : "50",
-  "Pcs" : "50"
+  "Amount without Tax & Discount" : "16700",
+  "Quantity" : "51",
+  "Pcs" : "51"
 }, {
   "Store Name" : "Saket",
   "Service Name" : "Shoe Colouring",
@@ -51,7 +51,7 @@
   "Store Name" : "Saket",
   "Service Name" : "Wash and Iron",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "5460",
-  "Quantity" : "6",
-  "Pcs" : "6"
+  "Amount without Tax & Discount" : "7728",
+  "Quantity" : "8",
+  "Pcs" : "8"
 } ]
