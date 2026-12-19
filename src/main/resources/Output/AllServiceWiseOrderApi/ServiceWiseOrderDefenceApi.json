@@ -9,14 +9,21 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "51132",
-  "Quantity" : "216",
-  "Pcs" : "230"
+  "Amount without Tax & Discount" : "54118",
+  "Quantity" : "232",
+  "Pcs" : "246"
 }, {
   "Store Name" : "Defence Colony",
   "Service Name" : "Home Services",
   "Service Type" : "Primary Service",
   "Amount without Tax & Discount" : "600",
+  "Quantity" : "1",
+  "Pcs" : "1"
+}, {
+  "Store Name" : "Defence Colony",
+  "Service Name" : "Premium Laundry",
+  "Service Type" : "Primary Service",
+  "Amount without Tax & Discount" : "960",
   "Quantity" : "1",
   "Pcs" : "1"
 }, {
