@@ -2,16 +2,16 @@
   "Store Name" : "CR Park",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "97984.2",
-  "Quantity" : "355",
-  "Pcs" : "355"
+  "Amount without Tax & Discount" : "108203",
+  "Quantity" : "390",
+  "Pcs" : "390"
 }, {
   "Store Name" : "CR Park",
   "Service Name" : "Hanger",
   "Service Type" : "Top Up/Extra Service",
-  "Amount without Tax & Discount" : "445",
-  "Quantity" : "47",
-  "Pcs" : "47"
+  "Amount without Tax & Discount" : "475",
+  "Quantity" : "50",
+  "Pcs" : "50"
 }, {
   "Store Name" : "CR Park",
   "Service Name" : "Premium Laundry",
@@ -44,7 +44,7 @@
   "Store Name" : "CR Park",
   "Service Name" : "Wash and Iron",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "4536",
-  "Quantity" : "7",
-  "Pcs" : "7"
+  "Amount without Tax & Discount" : "4716",
+  "Quantity" : "8",
+  "Pcs" : "8"
 } ]
