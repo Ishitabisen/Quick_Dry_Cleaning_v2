@@ -2,16 +2,16 @@
   "Store Name" : "Greenpark",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "265508",
-  "Quantity" : "990",
-  "Pcs" : "996"
+  "Amount without Tax & Discount" : "273573",
+  "Quantity" : "1010",
+  "Pcs" : "1016"
 }, {
   "Store Name" : "Greenpark",
   "Service Name" : "Hanger",
   "Service Type" : "Top Up/Extra Service",
-  "Amount without Tax & Discount" : "3735.25",
-  "Quantity" : "344",
-  "Pcs" : "345"
+  "Amount without Tax & Discount" : "3840.25",
+  "Quantity" : "353",
+  "Pcs" : "354"
 }, {
   "Store Name" : "Greenpark",
   "Service Name" : "Premium Laundry",
@@ -23,9 +23,9 @@
   "Store Name" : "Greenpark",
   "Service Name" : "Leather Care",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "23363",
-  "Quantity" : "25",
-  "Pcs" : "39"
+  "Amount without Tax & Discount" : "24272",
+  "Quantity" : "26",
+  "Pcs" : "40"
 }, {
   "Store Name" : "Greenpark",
   "Service Name" : "Softner",
@@ -37,9 +37,9 @@
   "Store Name" : "Greenpark",
   "Service Name" : "Steam Iron",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "23924",
-  "Quantity" : "126",
-  "Pcs" : "126"
+  "Amount without Tax & Discount" : "24931.5",
+  "Quantity" : "131",
+  "Pcs" : "131"
 }, {
   "Store Name" : "Greenpark",
   "Service Name" : "Starch",
@@ -51,9 +51,9 @@
   "Store Name" : "Greenpark",
   "Service Name" : "Wash and Fold",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "17095.5",
-  "Quantity" : "22",
-  "Pcs" : "22"
+  "Amount without Tax & Discount" : "19210.5",
+  "Quantity" : "25",
+  "Pcs" : "25"
 }, {
   "Store Name" : "Greenpark",
   "Service Name" : "Wash and Iron",
