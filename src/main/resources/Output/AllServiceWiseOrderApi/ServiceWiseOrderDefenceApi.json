@@ -2,16 +2,16 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Alteration",
   "Service Type" : "Top Up/Extra Service",
-  "Amount without Tax & Discount" : "400",
-  "Quantity" : "2",
-  "Pcs" : "2"
+  "Amount without Tax & Discount" : "700",
+  "Quantity" : "3",
+  "Pcs" : "3"
 }, {
   "Store Name" : "Defence Colony",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "80159",
-  "Quantity" : "339",
-  "Pcs" : "355"
+  "Amount without Tax & Discount" : "86169",
+  "Quantity" : "351",
+  "Pcs" : "367"
 }, {
   "Store Name" : "Defence Colony",
   "Service Name" : "Home Services",
@@ -58,7 +58,7 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Wash and Iron",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "17676",
-  "Quantity" : "17",
-  "Pcs" : "17"
+  "Amount without Tax & Discount" : "18816",
+  "Quantity" : "18",
+  "Pcs" : "18"
 } ]
