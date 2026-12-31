@@ -9,9 +9,9 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Dry Cleaning",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "88099",
-  "Quantity" : "363",
-  "Pcs" : "379"
+  "Amount without Tax & Discount" : "92189",
+  "Quantity" : "379",
+  "Pcs" : "395"
 }, {
   "Store Name" : "Defence Colony",
   "Service Name" : "Home Services",
@@ -30,9 +30,9 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Leather Care",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "2019",
-  "Quantity" : "2",
-  "Pcs" : "2"
+  "Amount without Tax & Discount" : "7127",
+  "Quantity" : "6",
+  "Pcs" : "7"
 }, {
   "Store Name" : "Defence Colony",
   "Service Name" : "Premium Dry Cleaning",
@@ -44,9 +44,9 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Steam Iron",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "4130",
-  "Quantity" : "27",
-  "Pcs" : "27"
+  "Amount without Tax & Discount" : "4230",
+  "Quantity" : "28",
+  "Pcs" : "28"
 }, {
   "Store Name" : "Defence Colony",
   "Service Name" : "Wash and Fold",
@@ -58,7 +58,7 @@
   "Store Name" : "Defence Colony",
   "Service Name" : "Wash and Iron",
   "Service Type" : "Primary Service",
-  "Amount without Tax & Discount" : "18816",
-  "Quantity" : "18",
-  "Pcs" : "18"
+  "Amount without Tax & Discount" : "19992",
+  "Quantity" : "19",
+  "Pcs" : "19"
 } ]

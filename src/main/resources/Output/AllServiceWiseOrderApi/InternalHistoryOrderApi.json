@@ -2914,6 +2914,72 @@
   "Pcs" : "2",
   "Amount without Tax & Discount" : "630"
 }, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21220",
+  "Customer Details" : "semmi e13 gp main",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "06 Jan 2027",
+  "Garment Details Qty Wise" : "1-QUILT DOUBLE",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "570"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21221",
+  "Customer Details" : "Digvijay Singh M9 Greenpark Ext",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "1-JACKET, 1-PANTS, 3-SHIRT, 1-SWEAT SHIRT",
+  "Qty" : "6",
+  "Pcs" : "6",
+  "Amount without Tax & Discount" : "1270"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21222",
+  "Customer Details" : "amit sharma B6 / 107 3rd floor sje",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "2-BED SPREAD SINGLE, 1-COAT, 1-DUPATTA (LIGHT), 4-JACKET, 2-JEANS, 3-KAMEEZ /KURTA (LIGHT), 9-PANTS, 2-PYJAMA, 5-SHIRT, 3-SHORTS, 3-SWEAT SHIRT, 1-SWEATER (FULL SLEEVE), 7-T SHIRT, 2-TOP (LIGHT), 2-TOP (MEDIUM), 6-TRACK PANT",
+  "Qty" : "53",
+  "Pcs" : "53",
+  "Amount without Tax & Discount" : "10055"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21223",
+  "Customer Details" : "rakesh joshi F6a hauz khas enclave",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "1-LONGCOAT",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "560"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21224",
+  "Customer Details" : "Kranti gp",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "4-DRESS (LIGHT), 2-KAMEEZ /KURTA (LIGHT), 1-PANTS",
+  "Qty" : "7",
+  "Pcs" : "7",
+  "Amount without Tax & Discount" : "2150"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21225",
+  "Customer Details" : "jay t 5 ground floor green park main",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "1-COAT",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "360"
+}, {
   "Service Name" : "Hanger",
   "Store Name" : "Greenpark",
   "Order Number" : "G20835",
@@ -4284,6 +4350,39 @@
   "Customer Details" : "semmi e13 gp main",
   "Order Date" : "30 Dec 2026",
   "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-COAT",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "10"
+}, {
+  "Service Name" : "Hanger",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21222",
+  "Customer Details" : "amit sharma B6 / 107 3rd floor sje",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "1-COAT, 5-SHIRT, 7-PANTS",
+  "Qty" : "13",
+  "Pcs" : "13",
+  "Amount without Tax & Discount" : "130"
+}, {
+  "Service Name" : "Hanger",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21223",
+  "Customer Details" : "rakesh joshi F6a hauz khas enclave",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "1-LONGCOAT",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "10"
+}, {
+  "Service Name" : "Hanger",
+  "Store Name" : "Greenpark",
+  "Order Number" : "G21225",
+  "Customer Details" : "jay t 5 ground floor green park main",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
   "Garment Details Qty Wise" : "1-COAT",
   "Qty" : "1",
   "Pcs" : "1",
@@ -6973,6 +7072,17 @@
   "Pcs" : "1",
   "Amount without Tax & Discount" : "190"
 }, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "CR Park",
+  "Order Number" : "C5702",
+  "Customer Details" : "shifali thakkur B/240 3rd floor c r park",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "07 Jan 2027",
+  "Garment Details Qty Wise" : "1-JACKET, 1-QUILT DOUBLE, 1-STOLE",
+  "Qty" : "3",
+  "Pcs" : "3",
+  "Amount without Tax & Discount" : "1100"
+}, {
   "Service Name" : "Hanger",
   "Store Name" : "CR Park",
   "Order Number" : "C5557",
@@ -7292,6 +7402,17 @@
   "Pcs" : "1",
   "Amount without Tax & Discount" : "1280"
 }, {
+  "Service Name" : "Premium Laundry",
+  "Store Name" : "CR Park",
+  "Order Number" : "C5704",
+  "Customer Details" : "Jaskaran Singh E92 2nd Floor Kalkaji",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-LAUNDRY GARMENT",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "2240"
+}, {
   "Service Name" : "Leather Care",
   "Store Name" : "CR Park",
   "Order Number" : "C5562",
@@ -7489,6 +7610,17 @@
   "Qty" : "1",
   "Pcs" : "2",
   "Amount without Tax & Discount" : "509"
+}, {
+  "Service Name" : "Leather Care",
+  "Store Name" : "CR Park",
+  "Order Number" : "C5703",
+  "Customer Details" : "Arpita f 1192 g floor c r park",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "1-LEATHER SHOES",
+  "Qty" : "1",
+  "Pcs" : "2",
+  "Amount without Tax & Discount" : "709"
 }, {
   "Service Name" : "Steam Iron",
   "Store Name" : "CR Park",
@@ -8821,6 +8953,50 @@
   "Pcs" : "4",
   "Amount without Tax & Discount" : "1400"
 }, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Saket",
+  "Order Number" : "S4240",
+  "Customer Details" : "ashu arora d 6  2 nd floor saket",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-JACKET",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "360"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Saket",
+  "Order Number" : "S4241",
+  "Customer Details" : "Subhash Dhuliya A 57 glf 2",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "2-COAT, 5-SPORT JACKET, 1-WAIST COAT",
+  "Qty" : "8",
+  "Pcs" : "8",
+  "Amount without Tax & Discount" : "2040"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Saket",
+  "Order Number" : "S4242",
+  "Customer Details" : "anchal 60 b 1 sainik farm",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-CHOLI / BLOUSE (HEAVY), 1-DUPATTA (LIGHT), 1-LEHNGA (LIGHT), 1-SHIRT, 2-T SHIRT",
+  "Qty" : "6",
+  "Pcs" : "6",
+  "Amount without Tax & Discount" : "1430"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Saket",
+  "Order Number" : "S4243",
+  "Customer Details" : "santosh sani fram d70  near ram mander",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-DRESS (MEDIUM), 1-JUMPER, 1-PYJAMA, 3-SHIRT, 1-SHORTS, 1-SKIRT, 3-TOP (LIGHT)",
+  "Qty" : "11",
+  "Pcs" : "11",
+  "Amount without Tax & Discount" : "2350"
+}, {
   "Service Name" : "Hanger",
   "Store Name" : "Saket",
   "Order Number" : "S4099",
@@ -9568,6 +9744,17 @@
   "Qty" : "2",
   "Pcs" : "2",
   "Amount without Tax & Discount" : "840"
+}, {
+  "Service Name" : "Premium Dry Cleaning",
+  "Store Name" : "Saket",
+  "Order Number" : "S4243",
+  "Customer Details" : "santosh sani fram d70  near ram mander",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-JACKET, 1-PALAZO",
+  "Qty" : "2",
+  "Pcs" : "2",
+  "Amount without Tax & Discount" : "650"
 }, {
   "Service Name" : "Shoe Colouring",
   "Store Name" : "Saket",
@@ -10746,6 +10933,50 @@
   "Pcs" : "1",
   "Amount without Tax & Discount" : "170"
 }, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Defence Colony",
+  "Order Number" : "D3672",
+  "Customer Details" : "Uday B 10",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "2-COAT",
+  "Qty" : "2",
+  "Pcs" : "2",
+  "Amount without Tax & Discount" : "720"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Defence Colony",
+  "Order Number" : "D3673",
+  "Customer Details" : "Manuj Gupta A 169 terrace",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-JACKET, 2-PANTS, 5-T SHIRT",
+  "Qty" : "8",
+  "Pcs" : "8",
+  "Amount without Tax & Discount" : "1400"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Defence Colony",
+  "Order Number" : "D3674",
+  "Customer Details" : "Sethi A 302",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "5-SWEAT SHIRT",
+  "Qty" : "5",
+  "Pcs" : "5",
+  "Amount without Tax & Discount" : "1600"
+}, {
+  "Service Name" : "Dry Cleaning",
+  "Store Name" : "Defence Colony",
+  "Order Number" : "D3675",
+  "Customer Details" : "Stella c 240 4th flore",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "04 Jan 2027",
+  "Garment Details Qty Wise" : "1-SHAWL (LOHI)",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "370"
+}, {
   "Service Name" : "Home Services",
   "Store Name" : "Defence Colony",
   "Order Number" : "D3551",
@@ -10800,6 +11031,17 @@
   "Qty" : "1",
   "Pcs" : "1",
   "Amount without Tax & Discount" : "709"
+}, {
+  "Service Name" : "Leather Care",
+  "Store Name" : "Defence Colony",
+  "Order Number" : "D3676",
+  "Customer Details" : "Jaskaran singh Kalka jii",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-LEATHER SHOES, 1-SLIPPERS, 2-TRAVEL SUITCASE BIG",
+  "Qty" : "4",
+  "Pcs" : "5",
+  "Amount without Tax & Discount" : "5108"
 }, {
   "Service Name" : "Premium Dry Cleaning",
   "Store Name" : "Defence Colony",
@@ -10921,6 +11163,17 @@
   "Qty" : "4",
   "Pcs" : "4",
   "Amount without Tax & Discount" : "700"
+}, {
+  "Service Name" : "Steam Iron",
+  "Store Name" : "Defence Colony",
+  "Order Number" : "D3676",
+  "Customer Details" : "Jaskaran singh Kalka jii",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-JEANS",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "100"
 }, {
   "Service Name" : "Wash and Fold",
   "Store Name" : "Defence Colony",
@@ -11218,4 +11471,15 @@
   "Qty" : "1",
   "Pcs" : "1",
   "Amount without Tax & Discount" : "1140"
+}, {
+  "Service Name" : "Wash and Iron",
+  "Store Name" : "Defence Colony",
+  "Order Number" : "D3677",
+  "Customer Details" : "Katherine C 265 GF",
+  "Order Date" : "31 Dec 2026",
+  "Due Date" : "03 Jan 2027",
+  "Garment Details Qty Wise" : "1-LAUNDRY GARMENT",
+  "Qty" : "1",
+  "Pcs" : "1",
+  "Amount without Tax & Discount" : "1176"
 } ]
