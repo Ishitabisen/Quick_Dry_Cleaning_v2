@@ -1,1 +1,22 @@
-[ ]
+[ {
+  "Store Name" : "Defence Colony",
+  "Service Name" : "Dry Cleaning",
+  "Service Type" : "Primary Service",
+  "Amount without Tax & Discount" : "478",
+  "Quantity" : "3",
+  "Pcs" : "3"
+}, {
+  "Store Name" : "Defence Colony",
+  "Service Name" : "Premium Laundry",
+  "Service Type" : "Primary Service",
+  "Amount without Tax & Discount" : "320",
+  "Quantity" : "1",
+  "Pcs" : "1"
+}, {
+  "Store Name" : "Defence Colony",
+  "Service Name" : "Wash and Iron",
+  "Service Type" : "Primary Service",
+  "Amount without Tax & Discount" : "660",
+  "Quantity" : "1",
+  "Pcs" : "1"
+} ]
